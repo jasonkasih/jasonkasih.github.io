@@ -1,0 +1,14 @@
+<article class="post-card{% if include.featured %} post-card--featured{% endif %}">
+  <a class="post-card__link" href="{{ include.post.url | relative_url }}">
+    <div class="post-card__meta">
+      <span class="category">{{ include.post.category }}</span>
+      <span>{{ include.post.reading_time }} min read</span>
+    </div>
+    <h2>{{ include.post.title }}</h2>
+    <p>{{ include.post.description }}</p>
+    <div class="post-card__footer">
+      <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%b %-d, %Y" }}</time>
+      <span class="post-card__arrow" aria-hidden="true">↗</span>
+    </div>
+  </a>
+</article>

@@ -1,0 +1,30 @@
+---
+layout: default
+title: Travel & food stories
+description: Travel and food stories about local markets, memorable meals, slow journeys, and the places worth savoring.
+permalink: /blog/
+---
+
+<section class="page-intro container">
+  <p class="kicker">Field notebook / 004</p>
+  <h1>Postcards, plates<br>&amp; places worth savoring.</h1>
+  <p>Notes from markets, neighborhood kitchens, and the scenic route—plus practical guides for traveling curiously and eating well.</p>
+  <ul class="topic-list" aria-label="Topics covered">
+    <li>Travel</li>
+    <li>Street food</li>
+    <li>Local markets</li>
+    <li>Food culture</li>
+  </ul>
+</section>
+
+<section class="container blog-listing" aria-label="All travel and food stories">
+  <div class="post-grid">
+    {% for post in site.posts %}
+      {% if forloop.first %}
+        {% include post-card.html post=post featured=true %}
+      {% else %}
+        {% include post-card.html post=post %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,58 @@
+---
+layout: default
+---
+
+<article class="post">
+  <header class="post-header">
+    <div class="container container--narrow">
+      <a class="back-link" href="{{ '/blog/' | relative_url }}">← All posts</a>
+      <div class="post-header__meta">
+        <span class="category">{{ page.category }}</span>
+        {% if page.region %}
+          <span class="post-classification">{{ page.region }}</span>
+        {% endif %}
+        <span>{{ page.reading_time }} min read</span>
+      </div>
+      <h1>{{ page.title }}</h1>
+      <p class="post-header__deck">{{ page.description }}</p>
+      <div class="post-byline">
+        <span class="byline-avatar" aria-hidden="true">{{ site.author.name | slice: 0 }}</span>
+        <div>
+          <strong>{{ site.author.name }}</strong>
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container container--narrow">
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+    {% if page.tags.size > 0 %}
+      <footer class="post-tags" aria-label="Post tags">
+        {% for tag in page.tags %}
+          <span>#{{ tag }}</span>
+        {% endfor %}
+      </footer>
+    {% endif %}
+
+    <nav class="post-navigation" aria-label="More posts">
+      {% if page.previous %}
+        <a href="{{ page.previous.url | relative_url }}">
+          <span>Previous post</span>
+          <strong>{{ page.previous.title }}</strong>
+        </a>
+      {% else %}
+        <span></span>
+      {% endif %}
+      {% if page.next %}
+        <a class="post-navigation__next" href="{{ page.next.url | relative_url }}">
+          <span>Next post</span>
+          <strong>{{ page.next.title }}</strong>
+        </a>
+      {% endif %}
+    </nav>
+  </div>
+</article>

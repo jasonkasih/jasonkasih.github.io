@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name }}, home">
+      <span class="brand-mark" aria-hidden="true">{{ site.author.name | slice: 0 }}</span>
+      <span>{{ site.author.name }}<span class="brand-dot">.</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="{% if page.url == '/' %}is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+      <a class="{% if page.url == '/blog/' or page.layout == 'post' %}is-active{% endif %}" href="{{ '/blog/' | relative_url }}">Stories</a>
+      <a href="{{ '/#approach' | relative_url }}">Philosophy</a>
+    </nav>
+
+    <a class="nav-contact" href="{{ '/blog/' | relative_url }}">Read the stories <span aria-hidden="true">→</span></a>
+  </div>
+</header>

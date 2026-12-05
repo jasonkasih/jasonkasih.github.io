@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" role="img" aria-labelledby="title desc">
+  <title id="title">Jason's illustrated avatar</title>
+  <desc id="desc">A smiling illustrated person with short dark hair, wearing a green jacket.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7e2d6"/>
+      <stop offset="1" stop-color="#d8d2c4"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48534a"/>
+      <stop offset="1" stop-color="#2f3a33"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="560" height="620" rx="42"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="560" height="620" fill="url(#background)"/>
+    <circle cx="477" cy="88" r="100" fill="#faf8f2" opacity=".55"/>
+    <circle cx="72" cy="494" r="134" fill="#2f3a33" opacity=".08"/>
+    <path d="M52 105c46-28 85-24 118 4" fill="none" stroke="#faf8f2" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+    <path d="M424 176v42M403 197h42" stroke="#faf8f2" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+    <path d="M98 620c9-136 77-214 181-214 107 0 174 78 184 214" fill="url(#jacket)"/>
+    <path d="M236 398h88v91c-18 27-68 27-88 0z" fill="#bd7056"/>
+  </g>
+  <path d="M236 398h88v69l-44 39-44-39z" fill="#a95f49" opacity=".5"/>
+  <ellipse cx="280" cy="260" rx="111" ry="137" fill="#d99675"/>
+  <ellipse cx="171" cy="276" rx="22" ry="30" fill="#d99675"/>
+  <ellipse cx="389" cy="276" rx="22" ry="30" fill="#d99675"/>
+  <path d="M172 263c-15-119 34-191 126-184 91 7 128 78 105 195l-37-82c-55 30-119 20-169-9z" fill="#242923"/>
+  <path d="M181 199c-13-67 15-119 62-143-45 34-59 81-51 132" fill="#343a33"/>
+  <path d="M226 252c12-8 25-8 37 0M303 252c12-8 25-8 37 0" fill="none" stroke="#4a3028" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="245" cy="266" r="6" fill="#252b26"/>
+  <circle cx="322" cy="266" r="6" fill="#252b26"/>
+  <path d="M279 271l-8 49 18 2" fill="none" stroke="#b76851" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M243 345c21 20 53 20 74 0" fill="none" stroke="#843f35" stroke-width="6" stroke-linecap="round"/>
+  <path d="M248 371c19 11 45 11 64 0" fill="#f5ede2" opacity=".9"/>
+  <path d="M190 620c3-83 14-137 42-177l48 54 49-54c28 40 38 94 42 177" fill="#2f3a33"/>
+  <path d="M232 443l48 54-37 123h-49c3-83 14-137 38-177zM328 443l-48 54 37 123h49c-3-83-14-137-38-177z" fill="#465346"/>
+  <path d="M280 497v123" stroke="#1f2622" stroke-width="3" opacity=".55"/>
+  <circle cx="280" cy="546" r="5" fill="#d8d2c4"/>
+  <circle cx="280" cy="583" r="5" fill="#d8d2c4"/>
+</svg>
