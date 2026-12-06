@@ -1,8 +1,7 @@
 title: Jason
-tagline: Travel, food & slow discoveries
-description: Travel and food stories about local markets, memorable meals, slow journeys, and the places worth savoring.
+tagline: Western Australian food & travel notes
+description: Notes from Perth markets, South West road trips, local grocers, and the Western Australian producers worth knowing.
 locale: en_US
-# Replace this placeholder with your production domain before deploying.
 url: "https://jasonchristian.au"
 baseurl: ""
 
@@ -11,11 +10,11 @@ author:
 
 profile:
   role: Travel & food writer
-  availability: Travel notes / Food stories / Slow discoveries
-  intro: I collect places, memorable meals, and stories worth sharing. Welcome to my field notebook.
-  location: Your city, Country
-  focus: Markets, memorable meals & the road less traveled
-  currently: Arrive hungry / Leave curious
+  availability: Perth, Western Australia / Food & travel notes
+  intro: I collect places, memorable meals, and stories worth sharing. Welcome to my Western Australian field notebook.
+  location: Perth, Western Australia
+  focus: Markets, authentic food & local groceries
+  currently: Arrive hungry / Leave only footprints
 
 markdown: kramdown
 kramdown:

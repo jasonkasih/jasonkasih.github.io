@@ -25,6 +25,14 @@ layout: default
     </div>
   </header>
 
+  {% if page.image %}
+    <div class="container container--wide">
+      <figure class="post-hero">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
+      </figure>
+    </div>
+  {% endif %}
+
   <div class="container container--narrow">
     <div class="post-content">
       {{ content }}
