@@ -368,7 +368,7 @@ h3 {
 
 .portrait-shape {
   position: absolute;
-  inset: 9% -8% -5% 12%;
+  inset: 9% 0 -5% 12%;
   border-radius: 46% 54% 42% 58% / 54% 40% 60% 46%;
   background: #d8d2c4;
   transform: rotate(6deg);
