@@ -1,6 +1,6 @@
 # Jason — Jekyll travel & food blog
 
-A self-contained Jekyll website with a travel/food profile homepage, a blog index, and four sample stories. All profile details and articles are demo content.
+A self-contained Jekyll website with a travel/food profile homepage, a blog index, and a growing collection of Western Australian stories.
 
 ## Run locally
 
