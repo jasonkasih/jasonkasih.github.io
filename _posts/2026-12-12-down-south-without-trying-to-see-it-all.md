@@ -6,8 +6,8 @@ date: 2026-12-12 08:30:00 +0000
 category: Road Trips
 region: Busselton, Dunsborough & Margaret River, WA
 reading_time: 7
-image: /assets/images/posts/wa-dunsborough-beach.jpg
-image_alt: Dunsborough Beach and Dunn Bay under a cloudy sky.
+image: /assets/images/posts/wa-busselton-jetty.jpg
+image_alt: Aerial view of Busselton Jetty stretching into clear blue water.
 tags:
   - South West
   - Road trips
@@ -31,6 +31,11 @@ From there, head towards Cape Naturaliste for the lighthouse precinct and coasta
 
 Return to Dunsborough for dinner. If you are planning to visit wineries during the weekend, keep tastings for a day when someone else is driving or join a tour.
 
+<figure>
+  <img src="{{ '/assets/images/posts/wa-yallingup-coast.jpg' | relative_url }}" alt="Rocky coastline and clear blue water near Yallingup, Western Australia." width="1600" height="1200" loading="lazy">
+  <figcaption>The coastline around Yallingup is worth a slow stop, not just a photo from the car.</figcaption>
+</figure>
+
 ## Day three: Caves Road, Margaret River and Hamelin Bay
 
 Take the Caves Road side of the journey rather than treating the highway as the only route south. Between the trees and the turn-offs, there are plenty of reasons to stop. Choose one or two that genuinely interest you—a bakery, a farm shop, a gallery, or a producer—instead of turning the morning into a series of five-minute photo stops.
@@ -38,6 +43,11 @@ Take the Caves Road side of the journey rather than treating the highway as the 
 Boranup Karri Forest is a good place to step out of the car and notice the change in scale. The road can be narrow and conditions vary, so drive accordingly and check local alerts before you go.
 
 Hamelin Bay makes a natural final stop. The water is clear, the bay is beautiful, and the stingrays are wild animals. Watch them without feeding or touching them, then give yourself a proper break before the drive back to Perth.
+
+<figure>
+  <img src="{{ '/assets/images/posts/wa-hamelin-bay.jpg' | relative_url }}" alt="Aerial view of clear turquoise water and white sand at Hamelin Bay." width="1600" height="900" loading="lazy">
+  <figcaption>Hamelin Bay is a good place to finish the loop before the drive back to Perth.</figcaption>
+</figure>
 
 > The best version of this trip is not the one with the most cellar doors. It is the one where you still remember the sound of the water.
 
@@ -50,7 +60,3 @@ Hamelin Bay makes a natural final stop. The water is clear, the bay is beautiful
 - Leave Augusta for another trip unless you have an extra day.
 
 Three days is enough to get a feel for the South West. It is not enough to see all of it, and that is exactly why the slower version works.
-
----
-
-*Header photo: [Calistemon](https://commons.wikimedia.org/wiki/File:Dunsborough_Beach_and_Dunn_Bay,_October_2023_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons. Resized.*

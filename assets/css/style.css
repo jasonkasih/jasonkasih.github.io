@@ -1035,6 +1035,26 @@ h3 {
   margin: 0;
 }
 
+.post-content figure {
+  margin: 2.2em 0;
+}
+
+.post-content figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.post-content figcaption {
+  margin-top: 0.8em;
+  color: var(--muted);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
 .post-content li {
   margin-bottom: 0.55em;
 }

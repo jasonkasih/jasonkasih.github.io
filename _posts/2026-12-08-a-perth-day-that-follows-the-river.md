@@ -7,7 +7,7 @@ category: City Guide
 region: Perth, Western Australia
 reading_time: 6
 image: /assets/images/posts/wa-perth-elizabeth-quay.jpg
-image_alt: Elizabeth Quay and the Perth city skyline beside the Swan River.
+image_alt: Perth skyline and waterfront buildings at Elizabeth Quay.
 tags:
   - Perth
   - Swan River
@@ -22,11 +22,21 @@ Kings Park is at its best before the heat settles in. Walk a section of the Lott
 
 In summer, an early start also leaves the middle of the day free for somewhere air-conditioned. The WA Museum Boola Bardip and the Art Gallery of Western Australia are both good options in the Perth Cultural Centre; check opening days and current exhibitions before you go.
 
+<figure>
+  <img src="{{ '/assets/images/posts/wa-perth-kings-park.jpg' | relative_url }}" alt="Aerial view of the Perth skyline and Swan River from Kings Park." width="1600" height="1061" loading="lazy">
+  <figcaption>Kings Park looks back over the Swan River to the city, with cooler air and softer light early in the day.</figcaption>
+</figure>
+
 ## Let lunch set the pace
 
 From the Cultural Centre, it is an easy wander into Northbridge. Around William Street and the surrounding blocks, there are enough cafés and restaurants to suit a quick lunch or a much longer one. Pick somewhere that looks busy with locals rather than trying to optimise every meal.
 
 Order a couple of things to share if you can. Then leave a little time to walk it off through the city streets instead of heading straight for the next attraction.
+
+<figure>
+  <img src="{{ '/assets/images/posts/wa-perth-city-street.jpg' | relative_url }}" alt="People walking along a tree-lined street in central Perth." width="1600" height="1195" loading="lazy">
+  <figcaption>The walk between the Cultural Centre, Northbridge and the city is part of the day, not just a transfer.</figcaption>
+</figure>
 
 ## Take the ferry, even if you have nowhere to be
 
@@ -48,7 +58,3 @@ A few things make the day work better:
 - Keep one part of the itinerary unplanned. A good coffee or an extra hour by the river is not wasted time.
 
 Perth does not always reveal itself from a car window. Slow down around the river, and the city starts to make a lot more sense.
-
----
-
-*Header photo: [-wuppertaler](https://commons.wikimedia.org/wiki/File:AUS_Perth,_Central_Business_District,_Elizabeth_Quay_027.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons. Resized.*
